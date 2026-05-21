@@ -1,0 +1,8 @@
+{
+  "incident_triage_score": 83.33,
+  "root_cause_confidence_score": 88.0,
+  "remediation_confidence_score": 88.0,
+  "recovery_safety_score": 100.0,
+  "autonomous_operator_effectiveness_score": 100.0,
+  "overall_runtime_score": 91.87
+}

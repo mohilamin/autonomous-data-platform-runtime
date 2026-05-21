@@ -1,0 +1,5 @@
+weights:
+  severity: 0.2
+  memory_similarity: 0.35
+  evidence_match: 0.3
+  governance_safety: 0.15

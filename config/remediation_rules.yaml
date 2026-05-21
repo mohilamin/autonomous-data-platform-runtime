@@ -1,0 +1,11 @@
+actions:
+  upstream_schema_drift: refresh_semantic_model
+  late_source_data: retry_pipeline
+  failed_data_contract: quarantine_dataset
+  feature_store_corruption: pause_pipeline
+  stale_rag_documents: recompute_embeddings
+  model_drift: rollback_model
+  metric_definition_conflict: freeze_metric_certification
+  governance_policy_misconfiguration: disable_ai_access
+  prompt_injection_attempt: disable_ai_access
+  warehouse_table_staleness: rerun_backfill

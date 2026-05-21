@@ -1,0 +1,16 @@
+policies:
+  retry_pipeline:
+    requires_approval: false
+    max_risk_level: medium
+  quarantine_dataset:
+    requires_approval: false
+    max_risk_level: high
+  rollback_model:
+    requires_approval: true
+    max_risk_level: high
+  disable_ai_access:
+    requires_approval: true
+    max_risk_level: critical
+  freeze_metric_certification:
+    requires_approval: false
+    max_risk_level: high

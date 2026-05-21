@@ -1,0 +1,86 @@
+[
+  {
+    "incident_id": "INC-0001",
+    "predicted_root_cause": "late_source_data",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0001 matched signals: pipeline_sla_breach_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0002",
+    "predicted_root_cause": "upstream_schema_drift",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0002 matched signals: schema_drift_breaking_metric_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0003",
+    "predicted_root_cause": "stale_rag_documents",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0003 matched signals: rag_hallucination_spike_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0004",
+    "predicted_root_cause": "model_drift",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0004 matched signals: fraud_model_drift_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0005",
+    "predicted_root_cause": "feature_store_corruption",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0005 matched signals: feature_store_quality_drop_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0006",
+    "predicted_root_cause": "governance_policy_misconfiguration",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0006 matched signals: ai_policy_violation_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0007",
+    "predicted_root_cause": "failed_data_contract",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0007 matched signals: data_contract_failure_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0008",
+    "predicted_root_cause": "metric_definition_conflict",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0008 matched signals: semantic_metric_conflict_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0009",
+    "predicted_root_cause": "prompt_injection_attempt",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0009 matched signals: prompt_injection_attack_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0010",
+    "predicted_root_cause": "warehouse_table_staleness",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0010 matched signals: data_freshness_outage_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0011",
+    "predicted_root_cause": "downstream_dependency_break",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0011 matched signals: downstream_dashboard_mismatch_signal",
+    "matched_memory": true
+  },
+  {
+    "incident_id": "INC-0012",
+    "predicted_root_cause": "governance_policy_misconfiguration",
+    "root_cause_confidence_score": 88,
+    "evidence": "Incident INC-0012 matched signals: governance_control_failure_signal",
+    "matched_memory": true
+  }
+]

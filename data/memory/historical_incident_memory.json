@@ -1,0 +1,123 @@
+[
+  {
+    "memory_id": "MEM-0001",
+    "historical_incident_type": "upstream_schema_drift",
+    "symptoms": "Historical symptoms associated with upstream_schema_drift.",
+    "root_cause": "upstream_schema_drift",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 25,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "upstream schema drift",
+    "confidence_weight": 0.67
+  },
+  {
+    "memory_id": "MEM-0002",
+    "historical_incident_type": "late_source_data",
+    "symptoms": "Historical symptoms associated with late_source_data.",
+    "root_cause": "late_source_data",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 30,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "late source data",
+    "confidence_weight": 0.69
+  },
+  {
+    "memory_id": "MEM-0003",
+    "historical_incident_type": "failed_data_contract",
+    "symptoms": "Historical symptoms associated with failed_data_contract.",
+    "root_cause": "failed_data_contract",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 35,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "failed data contract",
+    "confidence_weight": 0.71
+  },
+  {
+    "memory_id": "MEM-0004",
+    "historical_incident_type": "feature_store_corruption",
+    "symptoms": "Historical symptoms associated with feature_store_corruption.",
+    "root_cause": "feature_store_corruption",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 40,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "feature store corruption",
+    "confidence_weight": 0.73
+  },
+  {
+    "memory_id": "MEM-0005",
+    "historical_incident_type": "stale_rag_documents",
+    "symptoms": "Historical symptoms associated with stale_rag_documents.",
+    "root_cause": "stale_rag_documents",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 45,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "stale rag documents",
+    "confidence_weight": 0.75
+  },
+  {
+    "memory_id": "MEM-0006",
+    "historical_incident_type": "model_drift",
+    "symptoms": "Historical symptoms associated with model_drift.",
+    "root_cause": "model_drift",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 50,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "model drift",
+    "confidence_weight": 0.77
+  },
+  {
+    "memory_id": "MEM-0007",
+    "historical_incident_type": "metric_definition_conflict",
+    "symptoms": "Historical symptoms associated with metric_definition_conflict.",
+    "root_cause": "metric_definition_conflict",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 55,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "metric definition conflict",
+    "confidence_weight": 0.79
+  },
+  {
+    "memory_id": "MEM-0008",
+    "historical_incident_type": "governance_policy_misconfiguration",
+    "symptoms": "Historical symptoms associated with governance_policy_misconfiguration.",
+    "root_cause": "governance_policy_misconfiguration",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 60,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "governance policy misconfiguration",
+    "confidence_weight": 0.81
+  },
+  {
+    "memory_id": "MEM-0009",
+    "historical_incident_type": "prompt_injection_attempt",
+    "symptoms": "Historical symptoms associated with prompt_injection_attempt.",
+    "root_cause": "prompt_injection_attempt",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 65,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "prompt injection attempt",
+    "confidence_weight": 0.83
+  },
+  {
+    "memory_id": "MEM-0010",
+    "historical_incident_type": "warehouse_table_staleness",
+    "symptoms": "Historical symptoms associated with warehouse_table_staleness.",
+    "root_cause": "warehouse_table_staleness",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 70,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "warehouse table staleness",
+    "confidence_weight": 0.85
+  },
+  {
+    "memory_id": "MEM-0011",
+    "historical_incident_type": "downstream_dependency_break",
+    "symptoms": "Historical symptoms associated with downstream_dependency_break.",
+    "root_cause": "downstream_dependency_break",
+    "remediation_action": "execute governed remediation and validate downstream recovery",
+    "recovery_time_minutes": 75,
+    "prevention_action": "add monitor, contract, or policy guardrail",
+    "similar_signal_patterns": "downstream dependency break",
+    "confidence_weight": 0.87
+  }
+]

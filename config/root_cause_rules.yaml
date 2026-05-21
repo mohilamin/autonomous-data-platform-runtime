@@ -1,0 +1,7 @@
+root_causes:
+  upstream_schema_drift: Check contract changes and semantic models.
+  late_source_data: Check source delivery and SLA monitors.
+  failed_data_contract: Quarantine failing records and block downstream promotion.
+  model_drift: Freeze model promotion and review feature distributions.
+  stale_rag_documents: Refresh source documents and rebuild retrieval assets.
+  prompt_injection_attempt: Disable unsafe AI access and review policy controls.

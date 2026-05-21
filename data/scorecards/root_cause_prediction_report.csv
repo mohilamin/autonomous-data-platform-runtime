@@ -1,0 +1,13 @@
+incident_id,predicted_root_cause,root_cause_confidence_score,evidence,matched_memory
+INC-0001,late_source_data,88,Incident INC-0001 matched signals: pipeline_sla_breach_signal,True
+INC-0002,upstream_schema_drift,88,Incident INC-0002 matched signals: schema_drift_breaking_metric_signal,True
+INC-0003,stale_rag_documents,88,Incident INC-0003 matched signals: rag_hallucination_spike_signal,True
+INC-0004,model_drift,88,Incident INC-0004 matched signals: fraud_model_drift_signal,True
+INC-0005,feature_store_corruption,88,Incident INC-0005 matched signals: feature_store_quality_drop_signal,True
+INC-0006,governance_policy_misconfiguration,88,Incident INC-0006 matched signals: ai_policy_violation_signal,True
+INC-0007,failed_data_contract,88,Incident INC-0007 matched signals: data_contract_failure_signal,True
+INC-0008,metric_definition_conflict,88,Incident INC-0008 matched signals: semantic_metric_conflict_signal,True
+INC-0009,prompt_injection_attempt,88,Incident INC-0009 matched signals: prompt_injection_attack_signal,True
+INC-0010,warehouse_table_staleness,88,Incident INC-0010 matched signals: data_freshness_outage_signal,True
+INC-0011,downstream_dependency_break,88,Incident INC-0011 matched signals: downstream_dashboard_mismatch_signal,True
+INC-0012,governance_policy_misconfiguration,88,Incident INC-0012 matched signals: governance_control_failure_signal,True

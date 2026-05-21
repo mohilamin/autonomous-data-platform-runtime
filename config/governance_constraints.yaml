@@ -1,0 +1,5 @@
+constraints:
+  - production_data_mutation_requires_approval
+  - disable_ai_access_requires_governance_review
+  - rollback_model_requires_mlops_owner
+  - quarantine_dataset_allowed_for_high_confidence_contract_failures

@@ -1,0 +1,3 @@
+project_name: Autonomous Data Platform Runtime
+random_seed: 42
+warehouse_path: data/warehouse/autonomous_runtime.duckdb

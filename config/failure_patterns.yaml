@@ -1,0 +1,11 @@
+patterns:
+  schema_drift_breaking_metric: upstream_schema_drift
+  rag_hallucination_spike: stale_rag_documents
+  fraud_model_drift: model_drift
+  feature_store_quality_drop: feature_store_corruption
+  ai_policy_violation: governance_policy_misconfiguration
+  data_contract_failure: failed_data_contract
+  semantic_metric_conflict: metric_definition_conflict
+  prompt_injection_attack: prompt_injection_attempt
+  data_freshness_outage: warehouse_table_staleness
+  pipeline_sla_breach: late_source_data
