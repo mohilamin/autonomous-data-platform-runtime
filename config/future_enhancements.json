@@ -1,0 +1,31 @@
+{
+  "project_name": "autonomous-data-platform-runtime",
+  "enhancement_theme": "autonomous data platform operations",
+  "future_enhancements": [
+    {
+      "name": "OpenLineage ingestion",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    },
+    {
+      "name": "PagerDuty/Slack routing",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    },
+    {
+      "name": "workflow orchestration hooks",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    },
+    {
+      "name": "policy approval gates",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    },
+    {
+      "name": "production observability",
+      "status": "planned",
+      "why_it_matters": "Moves the local prototype closer to an enterprise implementation path."
+    }
+  ]
+}
